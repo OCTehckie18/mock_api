@@ -1,0 +1,4 @@
+[
+  { "id": 1, "name": "Rahul", "age": 10, "progress": "Basic Reading" },
+  { "id": 2, "name": "Sita", "age": 12, "progress": "Math Level 1" }
+]
